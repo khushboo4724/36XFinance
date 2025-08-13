@@ -1,0 +1,115 @@
+* {
+    font-family: Helvetica;
+  }
+body {
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(135deg, #1e0033, #000000);
+    color: white;
+  }
+  
+  .loan-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); /* 3 cards per row */
+    gap: 2rem;
+    padding: 0 1rem;
+  }
+  
+  .deposits-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 2rem;
+  }
+  
+  /* Image Section */
+  .deposit-section {
+    background-image: url("../assets/depositshome.png"); /* change to deposits banner */
+    background-size: cover;
+    background-position: center;
+    height: 300px;
+    width: 100vw;
+    margin-left: calc(-50vw + 50%);
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 3rem;
+  }
+  
+  .overlay {
+    background-color: rgba(0, 0, 0, 0.5);
+    padding: 2rem;
+    text-align: center;
+    width: 100%;
+  }
+  
+  .loan-section-heading {
+    font-size: 2.5rem;
+    font-weight: bold;
+    background: linear-gradient(to right, white, #9f7aea);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    margin-bottom: 1rem;
+  }
+  
+  .loan-section-subheading {
+    font-size: 1.1rem;
+    color: #ffffff;
+    margin-bottom: 0;
+  }
+  
+  .loan-card {
+    background: linear-gradient(135deg, #1a1a1a, #3d1d69);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    border-radius: 12px;
+    padding: 1.5rem;
+    transition: transform 0.2s ease;
+    color: white;
+    box-shadow: 0 0 20px rgba(159, 122, 234, 0.3);
+    min-height: 260px;
+  }
+  
+  .loan-card:hover {
+    transform: translateY(-5px);
+  }
+  
+  .loan-title {
+    font-size: 1.6rem;
+    font-weight: bold;
+    background: linear-gradient(to right, #9f7aea, #ffffff);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    margin-bottom: 0.5rem;
+    text-shadow: 0 0 5px rgba(255, 255, 255, 0.3);
+  }
+  
+  .book-button {
+    margin-top: 1rem;
+    padding: 0.9rem 2rem; /* Bigger button */
+    font-size: 1.1rem; /* Larger text */
+    background-color: #9f7aea;
+    color: white;
+    border: none;
+    border-radius: 10px; /* Slightly more rounded */
+    font-weight: 700;
+    cursor: pointer;
+    transition: background 0.3s ease, transform 0.2s ease;
+  }
+  
+  .book-button:hover {
+    background-color: #7e5bef;
+    transform: scale(1.05); /* Slight zoom on hover */
+  }
+  
+  
+  .loan-description {
+    margin-bottom: 1rem;
+    color: #dddddd;
+  }
+  
+  @media (max-width: 768px) {
+    .loan-grid {
+      grid-template-columns: 1fr;
+    }
+  }
+  
